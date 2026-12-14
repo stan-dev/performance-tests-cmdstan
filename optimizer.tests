@@ -5,3 +5,4 @@ optimizer-stress-models/constraints.stan
 optimizer-stress-models/inline-rng.stan
 optimizer-stress-models/inline-eigen.stan
 optimizer-stress-models/sean-regressions.stan
+optimizer-stress-models/partial-eval-edges.stan
